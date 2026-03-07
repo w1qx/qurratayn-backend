@@ -37,6 +37,9 @@ Open the `.env` file using a text editor (e.g., `nano .env` or `vim .env`) and a
 # Application Port
 PORT=5001
 
+# Allowed Origins for CORS (Frontend Address)
+ALLOWED_ORIGINS=http://localhost:3000,https://qurratayn.org,https://www.qurratayn.org
+
 # JWT Secret Key for authentication (Change this to a strong, random string in production!)
 JWT_SECRET=
 
