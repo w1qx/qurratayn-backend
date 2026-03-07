@@ -76,6 +76,17 @@ pm2 startup
 ### 6. Set Up Nginx Reverse Proxy (Optional but Recommended)
 Usually, Node.js applications run on a specific port (like `5001`). To expose this over standard HTTP/HTTPS (port 80 or 443), you should use a reverse proxy like Nginx or Apache. Make sure to point API traffic to `http://localhost:5001`.
 
+An `nginx.conf` file has been provided in this directory. When you are on your Ubuntu server, you can copy the contents of this `.conf` file into `/etc/nginx/sites-available/`.
+
+For example, replace `api.yourdomain.com` with `api.qurratayn.org` in the file. After saving it on the server, link it to `sites-enabled` and reload Nginx:
+
+```bash
+sudo cp nginx.conf /etc/nginx/sites-available/backend.conf
+# Edit the server_name in the copied file: sudo nano /etc/nginx/sites-available/backend.conf
+sudo ln -s /etc/nginx/sites-available/backend.conf /etc/nginx/sites-enabled/
+sudo systemctl reload nginx
+```
+
 ## Local Development
 If you just want to run the application locally for development or testing:
 ```bash
