@@ -15,7 +15,7 @@ const PORT = process.env.PORT || 5000;
 // Configure allowed origins for CORS
 const allowedOrigins = process.env.ALLOWED_ORIGINS
     ? process.env.ALLOWED_ORIGINS.split(',')
-    : ['http://localhost:3000', 'http://127.0.0.1:3000', 'https://qurratayn.org', 'https://www.qurratayn.org'];
+    : ['http://localhost:3000', 'http://127.0.0.1:3000', 'https://qurratayn.org', 'https://www.qurratayn.org' , 'http://142.93.209.50:3000'];
 
 app.use(cors({
     origin: function (origin, callback) {
