@@ -1,0 +1,90 @@
+{
+  "sections": [
+    {
+      "id": "1",
+      "title": "القوائم المالية والميزانيات",
+      "image": "/images/governance/financial.jpg",
+      "items": [
+        {
+          "id": "1",
+          "title": "الميزانية المنتهية المعتمدة للعام الهجري 1436",
+          "pdfUrl": "/files/governance/1771509940102-865143111.pdf"
+        },
+        {
+          "id": "2",
+          "title": "الميزانية المنتهية المعتمدة للعام الميلادي 2016م",
+          "pdfUrl": "/files/governance/1771510043519-39830049.pdf"
+        },
+        {
+          "id": "3",
+          "title": "الميزانية المنتهية المعتمدة للعام الميلادي 2017م",
+          "pdfUrl": "/files/governance/1771510048055-107677486.pdf"
+        },
+        {
+          "id": "4",
+          "title": "الميزانية المنتهية المعتمدة للعام الميلادي 2018م",
+          "pdfUrl": "/files/governance/1771510051888-635054840.pdf"
+        },
+        {
+          "id": "1771820688363",
+          "title": "عنصر جديد",
+          "pdfUrl": ""
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "اجتماعات الجمعية العمومية",
+      "image": "/images/governance/meetings.jpg",
+      "items": []
+    },
+    {
+      "id": "3",
+      "title": "السياسات والانظمة",
+      "image": "/images/governance/policies.jpg",
+      "items": []
+    },
+    {
+      "id": "4",
+      "title": "الاجراءات و اللوائح",
+      "image": "/images/governance/procedures.jpg",
+      "items": []
+    },
+    {
+      "id": "5",
+      "title": "التقارير السنوية",
+      "image": "/images/governance/reports.jpg",
+      "items": []
+    },
+    {
+      "id": "6",
+      "title": "اللجان المساندة",
+      "image": "/images/governance/committees.jpg",
+      "items": []
+    },
+    {
+      "id": "1770913717150",
+      "title": "قسم جديد",
+      "image": "/images/governance/default.jpg",
+      "items": []
+    },
+    {
+      "id": "1770913735133",
+      "title": "قسم جديد",
+      "image": "/images/governance/default.jpg",
+      "items": []
+    },
+    {
+      "id": "1770913735292",
+      "title": "قسم جديد",
+      "image": "/images/governance/default.jpg",
+      "items": []
+    },
+    {
+      "id": "1770916175975",
+      "title": "قسم جديد",
+      "image": "/images/governance/default.jpg",
+      "items": []
+    }
+  ]
+}
