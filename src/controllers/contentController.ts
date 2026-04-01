@@ -3,7 +3,7 @@ import fs from 'fs';
 import path from 'path';
 import { LandingContent } from '../types';
 
-const contentPath = path.join(__dirname, '../db/content.json');
+const contentPath = path.join(process.cwd(), 'src/db/content.json');
 
 const readContent = (): LandingContent => {
     const data = fs.readFileSync(contentPath, 'utf-8');

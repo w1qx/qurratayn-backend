@@ -19,7 +19,7 @@ interface GovernanceData {
     sections: GovernanceSection[];
 }
 
-const dataPath = path.join(__dirname, '../db/governance.json');
+const dataPath = path.join(process.cwd(), 'src/db/governance.json');
 
 const readData = (): GovernanceData => {
     const data = fs.readFileSync(dataPath, 'utf-8');
